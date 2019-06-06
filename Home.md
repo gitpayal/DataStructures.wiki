@@ -33,13 +33,14 @@ We always start from root and compare with search term. if it is greater , go to
 the pseudo code : 
 
 `searchBinaryTree(exampleTree,searchItem){`
-`if(exampleTree == null) return null;`
-`if(exampleTree.val == searchItem) return exampleTree;`
-`if(exampleTree.val<searchTerm){`
-`searchBinaryTree(exampleTree.left, searchItem)`
-`} else {`
-`searchBinaryTree(exampleTree.right, searchItem)`
-`}`
+   `if(exampleTree == null) return null;`
+   `if(exampleTree.val == searchItem) return exampleTree;`
+   `if(exampleTree.val<searchTerm){`
+     `searchBinaryTree(exampleTree.left, searchItem)`
+   `} 
+    else {`
+    `searchBinaryTree(exampleTree.right, searchItem)`
+ `}`
 `}`
 
 Searching takes O(h) where h is height of tree.
@@ -54,11 +55,11 @@ Searching takes O(h) where h is height of tree.
 the pseudo code : 
 
 `traverseBinaryTree(exampleTree){`
-  `if(exampleTree!== null){`
-  `traverseTree(exampleTree.left)`
-  `processTreeVal(exampleTree.val)`
-  `traverseTree(exampleTree.right)`
-  `}`
+    `if(exampleTree!== null){`
+      `traverseTree(exampleTree.left)`
+      `processTreeVal(exampleTree.val)`
+      `traverseTree(exampleTree.right)`
+   `}`
 `}`
 
  Above code is basically in-order Traversal of search tree.Each node is processed once during the traversal which runs i O(n) where n is number of nodes
