@@ -71,11 +71,16 @@ if processTreeVal is done first  -- postOrder
 PostOrdder and preorder makes a lot of sense in arithmetic or logical expression
 
 
+* Insertion 
+   There is only one place to insert into a binaryTree .It combines search and allocating a node .
+   Insertion takes O(h) time for searching and constant time for node allocation and linking is constant time.
 
 * Finding minimum and maximum in the tree
 
-Minimum must be the descendent of leftmost node of the binary tree
-Similarly maximum is the right most node descendent.
+   Minimum must be the descendent of leftmost node of the binary tree Similarly maximum is the right most node    descendent.
+
+
+
 
 Traversal: There are three ways od traversal to the binary search tree 
             inorder
@@ -95,33 +100,6 @@ postorder -> traverse left
              process item
 
 preorder and post order are good for arithmetic and logical expressions
-
-
-Insertion in a tree :->
-    public void insert(int insertedNode){
-        
-       bst = insertBST(bst,insertedNode);
-    }
-    
-    private BSTNode insertBST(BSTNode bst,int insertedNode)
-    {
-        System.out.println("bst" +insertedNode);
-          if(bst == null ){
-              
-          bst = new BSTNode(insertedNode);
-          }
-          else if(insertedNode < bst.getData()) {
-              insertBST(bst.getLeft(),insertedNode);
-              
-          }else  {
-               insertBST(bst.getRight(),insertedNode);
-              
-          } 
-          
-          return bst;
-    }
-
-Insertion takes O(h) time for searching and constant time for node allocation and linking is constant time.
 
 Deletion : there are three cases
 
